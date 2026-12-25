@@ -30,7 +30,7 @@ To run this project locally:
 
 1. Clone the repository:
    
-   git clone https://github.com/YOUR_USERNAME/WoodNest.git
+   git clone https://github.com/sadiyaparveen1107/WoodNest.git
 
 2. Open the project folder:
    
